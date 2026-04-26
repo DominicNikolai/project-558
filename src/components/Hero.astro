@@ -226,11 +226,7 @@ import { baseUrl } from '@/utils/functions';
         const deltaTime = timestamp - lastTime;
         lastTime = timestamp;
         time += deltaTime * 0.001;
-
-        // Clear canvas
         this.ctx.clearRect(0, 0, this.canvas.width, this.canvas.height);
-
-        // Draw center dot
         this.ctx.beginPath();
         this.ctx.arc(centerX, centerY, 3, 0, Math.PI * 2);
         const rgb = hexToRgb(colors.primary);
