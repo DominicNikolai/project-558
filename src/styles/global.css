@@ -1,6 +1,6 @@
 :root {
-  --font-mono: "PP Supply Mono", monospace;
-  --font-sans: "PP Neue Montreal", sans-serif;
+  --font-mono: 'PP Supply Mono', monospace;
+  --font-sans: 'PP Neue Montreal', sans-serif;
   --color-text: #fff;
   --content-z: 2;
   --desktop-width: 500px;
@@ -8,18 +8,16 @@
 }
 
 @font-face {
-  font-family: "PP Neue Montreal";
-  src: url("/assets/PPNeueMontreal-Variable.woff2")
-    format("woff2");
+  font-family: 'PP Neue Montreal';
+  src: url('/assets/PPNeueMontreal-Variable.woff2') format('woff2');
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "PP Supply Mono";
-  src: url("/assets/PPSupplyMono-Variable.woff2")
-    format("woff2");
+  font-family: 'PP Supply Mono';
+  src: url('/assets/PPSupplyMono-Variable.woff2') format('woff2');
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
