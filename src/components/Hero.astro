@@ -232,8 +232,6 @@ import { baseUrl } from '@/utils/functions';
         const rgb = hexToRgb(colors.primary);
         this.ctx.fillStyle = `rgba(${rgb[0]}, ${rgb[1]}, ${rgb[2]}, 0.9)`;
         this.ctx.fill();
-
-        // Draw Line Pulse Wave animation
         dotRings.forEach((ring, ringIndex) => {
           for (let i = 0; i < ring.count; i++) {
             const angle = (i / ring.count) * Math.PI * 2;
